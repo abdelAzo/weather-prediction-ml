@@ -14,12 +14,12 @@ Rather than relying on black-box models, the project emphasizes **interpretabili
 - **Description:** Daily weather observations containing meteorological variables and categorical weather labels  
 
 # Features
-- `temp_max` – Maximum daily temperature  
-- `temp_min` – Minimum daily temperature  
-- `wind` – Wind speed  
-- `precipitation` – Daily precipitation  
-- `weather` – Weather condition *(target variable)*  
-- `date` – Date of observation  
+- `temp_max` - Maximum daily temperature  
+- `temp_min` - Minimum daily temperature  
+- `wind` - Wind speed  
+- `precipitation` - Daily precipitation  
+- `weather` - Weather condition *(target variable)*  
+- `date` - Date of observation  
 
 
 
@@ -111,3 +111,4 @@ M.Sc. Data Science & Analytics
 
 # References
 - Kaggle: Seattle Weather Dataset
+
